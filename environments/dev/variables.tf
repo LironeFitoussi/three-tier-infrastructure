@@ -51,7 +51,7 @@ variable "db_instance_class" {
 # GITHUB-OIDC MODULE VARIABLES
 variable "github_org" {
   type    = string
-  default = "IITC-College"
+  default = "LironeFitoussi"
 }
 
 variable "backend_repo_name" {
